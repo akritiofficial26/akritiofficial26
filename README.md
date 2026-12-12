@@ -3,7 +3,7 @@
 </p>
 
 
-<!-- DEVELOPER ID + PROJECTS -->
+
 
 <table width="100%">
 <tr>
