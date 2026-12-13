@@ -99,7 +99,7 @@
 </tr>
 </table>
 
-<!-- RANDOM DEV QUOTE -->
+
 
 <h2>✍️ Random Dev Quote</h2>
 
